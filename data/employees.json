@@ -1,0 +1,44 @@
+[
+    {
+        "id": "EMP001",
+        "name": "John Smith",
+        "department": "Engineering",
+        "position": "Software Engineer",
+        "phone": "0812345678"
+    },
+    {
+        "id": "000000",
+        "name": "Mr.Nattanon W",
+        "department": "IT",
+        "position": "Admin",
+        "phone": "0000000000"
+    },
+    {
+        "id": "000001",
+        "name": "a",
+        "department": "a",
+        "position": "a",
+        "phone": "a"
+    },
+    {
+        "id": "3",
+        "name": "3",
+        "department": "3",
+        "position": "3",
+        "phone": "3"
+    },
+    {
+        "id": "4",
+        "name": "4",
+        "department": "4",
+        "position": "4",
+        "phone": "4"
+    },
+    {
+        "id": "5",
+        "name": "5",
+        "department": "5",
+        "position": "5",
+        "phone": "5"
+    }
+]
